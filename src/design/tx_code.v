@@ -32,7 +32,7 @@ localparam IDLE=2'd0;
 localparam START=2'd1;
 localparam SHIFT=2'd2;
 localparam STOP=2'd3;
-reg [1:0] state;
+    reg [2:0] state;
 reg [WORD_LEN-1:0] shift_reg;
 reg [$clog2(WORD_LEN)-1:0] bit_count;
 reg [3:0] uart_count;
